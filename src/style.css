@@ -1,0 +1,25 @@
+/* Importa o tailwind CSS v4 */
+@import "tailwindcss";
+
+/* 
+Nesting
+A regra abaixo pertence ao card 
+*/
+.card-colaborador{
+  /* Faz uma animação suave */
+  transition: transform 0.2s;
+
+  /* & representa o proprio card-colaborador
+  Portanto: &:hover 
+  Equivale a: 
+  .card-colaborador:hover */
+
+  &:hover{
+    transform: translateY(-4px);
+  }
+  /* Também podemos criar uma regra 
+  para elementos dentro do card  */
+  .nome {
+    font-weight: bold;
+  }
+}

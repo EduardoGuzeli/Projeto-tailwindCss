@@ -1,0 +1,11 @@
+node -v
+npm -v
+npm create vite@latest portal-interno
+Vanilla
+JavaScript
+Yes
+
+Em outro terminal 
+npm install
+npm install tailwindcss @tailwindcss/vite
+touch vite.config.js
